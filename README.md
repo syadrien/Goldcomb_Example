@@ -201,4 +201,4 @@ By validating the underlying data and translating the findings into actionable r
 **Author:** Adrien SY  
 **Tools:** Python | SQL | Pandas | DuckDB | Jupyter Notebook  
 **Project Type:** Exploratory Data Analysis | Business Analytics | Data Quality Investigation
-** IA support ** ChatGPT for .Readme file
+**IA support** ChatGPT for .Readme file
