@@ -3,7 +3,7 @@
 
 ## Project Overview
 
-This project explores and analyzes the **Goldcomb Goods: Messy E-commerce Data for SQL** dataset to answer business questions related to customer activity, product refunds, and revenue performance.
+This project explores and analyzes the **Goldcomb Goods: Messy E-commerce Data for SQL** dataset from Kaggle to answer business questions related to customer activity, product refunds, and revenue performance.
 
 Using Python, SQL, Pandas, and DuckDB, the analysis investigates data quality issues, validates business metrics, and translates raw transactional data into actionable business insights.
 
