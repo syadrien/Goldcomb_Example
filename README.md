@@ -18,6 +18,9 @@ The analysis addresses four key business questions:
 3. **Revenue Reconciliation:** Why do Sales and Finance report different revenue figures for September 2026?
 4. **Revenue Performance:** What was the company's monthly Net Revenue from June through September 2026?
 
+<img width="593" height="456" alt="image" src="https://github.com/user-attachments/assets/79fe6d79-ca59-4851-8f7c-302b10f54a60" />
+
+
 ## Dataset
 
 **Source:** [Goldcomb Goods: Messy E-commerce Data for SQL](https://www.kaggle.com/datasets/ianklosowicz/goldcomb-goods-messy-e-commerce-data-for-sql)
